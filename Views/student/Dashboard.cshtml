@@ -1,0 +1,11 @@
+@{
+    ViewData["Title"] = "Student Dashboard";
+}
+
+<h2>Student Dashboard</h2>
+
+<ul>
+    <li><a asp-controller="Student" asp-action="RoomDetails">View Room Details</a></li>
+    <li><a asp-controller="Complaint" asp-action="Create">Submit Complaint</a></li>
+    <li><a asp-controller="Complaint" asp-action="MyComplaints">My Complaints</a></li>
+</ul>

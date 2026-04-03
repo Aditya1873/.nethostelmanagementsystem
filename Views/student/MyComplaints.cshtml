@@ -1,0 +1,39 @@
+@model List<HostelManagementSystem.Models.Complaint>
+
+@{
+    ViewData["Title"] = "My Complaints";
+}
+
+<h2>My Complaints</h2>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Id</th>
+        <th>Student Id</th>
+        <th>Subject</th>
+        <th>Description</th>
+        <th>Status</th>
+        <th>Complaint Date</th>
+    </tr>
+
+    @if (Model != null && Model.Count > 0)
+    {
+        foreach (var complaint in Model)
+        {
+            <tr>
+                <td>@complaint.Id</td>
+                <td>@complaint.StudentId</td>
+                <td>@complaint.Subject</td>
+                <td>@complaint.Description</td>
+                <td>@complaint.Status</td>
+                <td>@complaint.ComplaintDate</td>
+            </tr>
+        }
+    }
+    else
+    {
+        <tr>
+            <td colspan="6">No complaints found</td>
+        </tr>
+    }
+</table>

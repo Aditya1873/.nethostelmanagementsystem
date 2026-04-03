@@ -1,0 +1,32 @@
+@model HostelManagementSystem.Models.Complaint
+
+@{
+    ViewData["Title"] = "Submit Complaint";
+}
+
+<h2>Submit Complaint</h2>
+
+<form asp-action="Create" method="post">
+    <div>
+        <label>Student Id</label>
+        <input asp-for="StudentId" class="form-control" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Subject</label>
+        <input asp-for="Subject" class="form-control" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Description</label>
+        <textarea asp-for="Description" class="form-control"></textarea>
+    </div>
+
+    <br />
+
+    <button type="submit">Submit Complaint</button>
+</form>

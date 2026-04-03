@@ -1,0 +1,37 @@
+@model List<HostelManagementSystem.Models.Room>
+
+@{
+    ViewData["Title"] = "Room List";
+}
+
+<h2>Room List</h2>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Id</th>
+        <th>Room Number</th>
+        <th>Block</th>
+        <th>Capacity</th>
+        <th>Occupied Beds</th>
+    </tr>
+
+    @if (Model != null && Model.Count > 0)
+    {
+        foreach (var room in Model)
+        {
+            <tr>
+                <td>@room.Id</td>
+                <td>@room.RoomNumber</td>
+                <td>@room.Block</td>
+                <td>@room.Capacity</td>
+                <td>@room.OccupiedBeds</td>
+            </tr>
+        }
+    }
+    else
+    {
+        <tr>
+            <td colspan="5">No rooms found</td>
+        </tr>
+    }
+</table>

@@ -1,0 +1,39 @@
+@model HostelManagementSystem.Models.Warden
+
+@{
+    ViewData["Title"] = "Warden Register";
+}
+
+<h2>Warden Register</h2>
+
+<form asp-action="Register" method="post">
+    <div>
+        <label>Name</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Email</label>
+        <input asp-for="Email" class="form-control" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Password</label>
+        <input asp-for="Password" type="password" class="form-control" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Phone</label>
+        <input asp-for="Phone" class="form-control" />
+    </div>
+
+    <br />
+
+    <button type="submit">Register</button>
+</form>

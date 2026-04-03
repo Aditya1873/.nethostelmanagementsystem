@@ -1,0 +1,53 @@
+@model HostelManagementSystem.Models.Student
+
+@{
+    ViewData["Title"] = "Student Register";
+}
+
+<h2>Student Register</h2>
+
+<form asp-action="Register" method="post">
+    <div>
+        <label>Full Name</label>
+        <input asp-for="FullName" class="form-control" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Email</label>
+        <input asp-for="Email" class="form-control" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Password</label>
+        <input asp-for="Password" type="password" class="form-control" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Phone</label>
+        <input asp-for="Phone" class="form-control" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Course</label>
+        <input asp-for="Course" class="form-control" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Address</label>
+        <input asp-for="Address" class="form-control" />
+    </div>
+
+    <br />
+
+    <button type="submit">Register</button>
+</form>

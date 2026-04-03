@@ -1,0 +1,39 @@
+@model HostelManagementSystem.Models.Room
+
+@{
+    ViewData["Title"] = "Add Room";
+}
+
+<h2>Add Hostel Room</h2>
+
+<form asp-action="AddRoom" method="post">
+    <div>
+        <label>Room Number</label>
+        <input asp-for="RoomNumber" class="form-control" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Block</label>
+        <input asp-for="Block" class="form-control" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Capacity</label>
+        <input asp-for="Capacity" type="number" class="form-control" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Occupied Beds</label>
+        <input asp-for="OccupiedBeds" type="number" class="form-control" value="0" />
+    </div>
+
+    <br />
+
+    <button type="submit">Add Room</button>
+</form>

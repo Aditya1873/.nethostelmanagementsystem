@@ -1,0 +1,33 @@
+@model HostelManagementSystem.Models.Room
+
+@{
+    ViewData["Title"] = "Room Details";
+}
+
+<h2>My Room Details</h2>
+
+@if (Model != null)
+{
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Room Number</th>
+            <td>@Model.RoomNumber</td>
+        </tr>
+        <tr>
+            <th>Block</th>
+            <td>@Model.Block</td>
+        </tr>
+        <tr>
+            <th>Capacity</th>
+            <td>@Model.Capacity</td>
+        </tr>
+        <tr>
+            <th>Occupied Beds</th>
+            <td>@Model.OccupiedBeds</td>
+        </tr>
+    </table>
+}
+else
+{
+    <p>No room allotted yet.</p>
+}

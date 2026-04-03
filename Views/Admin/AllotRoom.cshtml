@@ -1,0 +1,54 @@
+@model HostelManagementSystem.Models.Allotment
+
+@{
+    ViewData["Title"] = "Allot Room";
+    var students = ViewBag.Students as List<HostelManagementSystem.Models.Student>;
+    var rooms = ViewBag.Rooms as List<HostelManagementSystem.Models.Room>;
+}
+
+<h2>Allot Room</h2>
+
+<form asp-action="AllotRoom" method="post">
+    <div>
+        <label>Select Student</label>
+        <select asp-for="StudentId" class="form-control">
+            <option value="">-- Select Student --</option>
+            @if (students != null)
+            {
+                foreach (var student in students)
+                {
+                    <option value="@student.Id">@student.FullName</option>
+                }
+            }
+        </select>
+    </div>
+
+    <br />
+
+    <div>
+        <label>Select Room</label>
+        <select asp-for="RoomId" class="form-control">
+            <option value="">-- Select Room --</option>
+            @if (rooms != null)
+            {
+                foreach (var room in rooms)
+                {
+                    <option value="@room.Id">
+                        @room.RoomNumber - @room.Block
+                    </option>
+                }
+            }
+        </select>
+    </div>
+
+    <br />
+
+    <div>
+        <label>Allotment Date</label>
+        <input asp-for="AllotmentDate" type="date" class="form-control" />
+    </div>
+
+    <br />
+
+    <button type="submit">Allot Room</button>
+</form>

@@ -1,0 +1,39 @@
+@model List<HostelManagementSystem.Models.Student>
+
+@{
+    ViewData["Title"] = "Student List";
+}
+
+<h2>Student List</h2>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Id</th>
+        <th>Full Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Course</th>
+        <th>Address</th>
+    </tr>
+
+    @if (Model != null && Model.Count > 0)
+    {
+        foreach (var student in Model)
+        {
+            <tr>
+                <td>@student.Id</td>
+                <td>@student.FullName</td>
+                <td>@student.Email</td>
+                <td>@student.Phone</td>
+                <td>@student.Course</td>
+                <td>@student.Address</td>
+            </tr>
+        }
+    }
+    else
+    {
+        <tr>
+            <td colspan="6">No students found</td>
+        </tr>
+    }
+</table>
